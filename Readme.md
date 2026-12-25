@@ -36,12 +36,12 @@ I'm interested in how systems are built, run and kept safe. My focus is on cloud
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=us3r236&layout=compact&theme=nightowl&hide_border=true&langs_count=10&cache_seconds=86400" alt="Top Languages" />
 </p>
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=us3r236&theme=nightowl&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Systemd's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=us3r236&theme=nightowl&radius=10" alt="us3r236's Activity Graph" />
+  <img width="100%" src="./profile/activity.svg" alt="us3r236's Activity Graph" />
 </p>
 
+<p align="center">
+  <img src="./profile/trophy.svg" alt="Systemd's GitHub Trophies" />
+</p>
 
 ## 🔗 Connect with Me
 <p align="center"><a href="https://github.com/us3r236" target="_blank">GitHub: @us3r236</a></p>
