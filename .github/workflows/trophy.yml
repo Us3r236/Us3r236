@@ -1,0 +1,75 @@
+name: Update README cards
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # daily, 00:00 UTC (05:30 IST)
+  workflow_dispatch:       # lets you run it by hand
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate activity graph
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LOGIN: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, urllib.request
+
+          login = os.environ["LOGIN"]
+          query = "query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}"
+          req = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=json.dumps({"query": query, "variables": {"login": login}}).encode(),
+              headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"]},
+          )
+          with urllib.request.urlopen(req, timeout=30) as res:
+              body = json.load(res)
+          if body.get("errors"):
+              raise SystemExit(body["errors"])
+
+          weeks = body["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+          days = [d for w in weeks for d in w["contributionDays"]][-31:]
+          top = max(max(d["contributionCount"] for d in days), 1)
+          step = 740 / max(len(days) - 1, 1)
+          pts = [(40 + i * step, 240 - d["contributionCount"] / top * 180) for i, d in enumerate(days)]
+          line = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+          area = f"40,240 {line} {pts[-1][0]:.1f},240"
+
+          svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 290" font-family="sans-serif" font-size="11">',
+                 '<rect width="820" height="290" rx="10" fill="#1a1b27"/>',
+                 f'<text x="410" y="30" fill="#70a5fd" font-size="16" text-anchor="middle">{login}: contributions, last {len(days)} days</text>',
+                 '<line x1="40" y1="240" x2="780" y2="240" stroke="#414868"/>',
+                 '<line x1="40" y1="60" x2="780" y2="60" stroke="#414868" stroke-dasharray="4"/>',
+                 f'<text x="32" y="64" fill="#a9b1d6" text-anchor="end">{top}</text>',
+                 '<text x="32" y="244" fill="#a9b1d6" text-anchor="end">0</text>',
+                 f'<polygon points="{area}" fill="#bf91f3" opacity="0.2"/>',
+                 f'<polyline points="{line}" fill="none" stroke="#bf91f3" stroke-width="2"/>']
+          for i, ((x, y), d) in enumerate(zip(pts, days)):
+              svg.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" fill="#38bdae"/>')
+              if i % 5 == 0:
+                  svg.append(f'<text x="{x:.1f}" y="262" fill="#a9b1d6" text-anchor="middle">{d["date"][5:]}</text>')
+          svg.append("</svg>")
+
+          os.makedirs("profile", exist_ok=True)
+          with open("profile/activity.svg", "w") as f:
+              f.write("\n".join(svg))
+          EOF
+      - name: Generate trophy card
+        uses: soulteary/github-profile-trophy-action@v1
+        with:
+          options: 'username=${{ github.repository_owner }}&theme=tokyonight&column=7&margin-w=4&no-frame=true'
+          path: profile/trophy.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN }}
+      - name: Commit images
+        if: ${{ !cancelled() }}   # still save the graph if trophies fail
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile
+          git diff --cached --quiet || git commit -m "Update README images"
+          git push
