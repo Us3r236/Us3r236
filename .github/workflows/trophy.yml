@@ -1,4 +1,4 @@
-name: Update activity graph
+name: Update README cards
 
 on:
   schedule:
@@ -59,10 +59,17 @@ jobs:
           with open("profile/activity.svg", "w") as f:
               f.write("\n".join(svg))
           EOF
-      - name: Commit graph
+      - name: Generate trophy cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LOGIN: ${{ github.repository_owner }}
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile
-          git diff --cached --quiet || git commit -m "Update activity graph"
-          git push
+          python3 - <<'EOF'
+          import json, os, urllib.request
+
+          query = """query($login:String!){user(login:$login){
+            followers{totalCount}
+            pullRequests{totalCount}
+            issues{totalCount}
+            contributionsCollection{contributionCalendar{totalContributions}}
+            repositories(first:100, ownerAffiliations:OWNER, isFork:false, privacy:PUBLIC,
