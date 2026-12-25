@@ -26,7 +26,7 @@ I'm interested in how systems are built, run and kept safe. My focus is on cloud
 <p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="Bash" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /></p>
 
 
-## 📊 GitHub Stats
+## 📊 GitHub Stats & Trophies
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=us3r236&show_icons=true&theme=nightowl&hide_border=true&count_private=true&cache_seconds=86400" alt="us3r236's GitHub Stats" width="49%" />
   <img src="https://streak-stats.demolab.com/?user=us3r236&theme=nightowl&hide_border=true&cache_seconds=86400" alt="us3r236's GitHub Streak" width="49%" />
@@ -39,6 +39,9 @@ I'm interested in how systems are built, run and kept safe. My focus is on cloud
   <img width="100%" src="./profile/activity.svg" alt="us3r236's Activity Graph" />
 </p>
 
+<p align="center">
+  <img width="100%" src="./profile/trophy.svg" alt="us3r236's GitHub Trophies" />
+</p>
 
 ## 🔗 Connect with Me
 <p align="center"><a href="https://github.com/us3r236" target="_blank">GitHub: @us3r236</a></p>
