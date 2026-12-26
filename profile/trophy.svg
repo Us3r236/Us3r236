@@ -13,11 +13,11 @@
 <path d="M44 30h42v18q0 22-21 26q-21-4-21-26zM61 72h8v12h-8zM52 83h26l4 9H48z" fill="url(#r1)"/>
 <path d="M65 39l3.5 7.5 8 1-6 5.500 1.500 8-7-4-7 4 1.500-8-6-5.500 8-1z" fill="#1a1b27" opacity="0.55"/>
 <text x="65" y="117" fill="#f0b27a" font-size="11" font-weight="700" letter-spacing="2">BRONZE</text>
-<text x="65" y="143" fill="#ffffff" font-size="24" font-weight="700">24</text>
+<text x="65" y="143" fill="#ffffff" font-size="24" font-weight="700">27</text>
 <text x="65" y="161" fill="#70a5fd" font-size="12">Contributions</text>
 <rect x="18" y="171" width="94" height="5" rx="2.5" fill="#343a55"/>
-<rect x="18" y="171" width="10.9" height="5" rx="2.5" fill="url(#r1)"/>
-<text x="65" y="190" fill="#787c99" font-size="9">176 to Silver</text>
+<rect x="18" y="171" width="12.3" height="5" rx="2.5" fill="url(#r1)"/>
+<text x="65" y="190" fill="#787c99" font-size="9">173 to Silver</text>
 </g>
 <g transform="translate(138,0)">
 <rect x="1" y="1" width="128" height="198" rx="14" fill="url(#bg)" stroke="url(#r1)" stroke-width="2"/>

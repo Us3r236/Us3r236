@@ -3,46 +3,46 @@
 <text x="410" y="30" fill="#70a5fd" font-size="16" text-anchor="middle">Us3r236: contributions, last 31 days</text>
 <line x1="40" y1="240" x2="780" y2="240" stroke="#414868"/>
 <line x1="40" y1="60" x2="780" y2="60" stroke="#414868" stroke-dasharray="4"/>
-<text x="32" y="64" fill="#a9b1d6" text-anchor="end">24</text>
+<text x="32" y="64" fill="#a9b1d6" text-anchor="end">27</text>
 <text x="32" y="244" fill="#a9b1d6" text-anchor="end">0</text>
-<polygon points="40,240 40.0,240.0 64.7,240.0 89.3,240.0 114.0,240.0 138.7,240.0 163.3,240.0 188.0,240.0 212.7,240.0 237.3,240.0 262.0,240.0 286.7,240.0 311.3,240.0 336.0,240.0 360.7,240.0 385.3,240.0 410.0,240.0 434.7,240.0 459.3,240.0 484.0,240.0 508.7,240.0 533.3,240.0 558.0,240.0 582.7,240.0 607.3,240.0 632.0,240.0 656.7,240.0 681.3,240.0 706.0,240.0 730.7,240.0 755.3,240.0 780.0,60.0 780.0,240" fill="#bf91f3" opacity="0.2"/>
-<polyline points="40.0,240.0 64.7,240.0 89.3,240.0 114.0,240.0 138.7,240.0 163.3,240.0 188.0,240.0 212.7,240.0 237.3,240.0 262.0,240.0 286.7,240.0 311.3,240.0 336.0,240.0 360.7,240.0 385.3,240.0 410.0,240.0 434.7,240.0 459.3,240.0 484.0,240.0 508.7,240.0 533.3,240.0 558.0,240.0 582.7,240.0 607.3,240.0 632.0,240.0 656.7,240.0 681.3,240.0 706.0,240.0 730.7,240.0 755.3,240.0 780.0,60.0" fill="none" stroke="#bf91f3" stroke-width="2"/>
+<polygon points="40,240 40.0,240.0 64.7,240.0 89.3,240.0 114.0,240.0 138.7,240.0 163.3,240.0 188.0,240.0 212.7,240.0 237.3,240.0 262.0,240.0 286.7,240.0 311.3,240.0 336.0,240.0 360.7,240.0 385.3,240.0 410.0,240.0 434.7,240.0 459.3,240.0 484.0,240.0 508.7,240.0 533.3,240.0 558.0,240.0 582.7,240.0 607.3,240.0 632.0,240.0 656.7,240.0 681.3,240.0 706.0,240.0 730.7,240.0 755.3,60.0 780.0,240.0 780.0,240" fill="#bf91f3" opacity="0.2"/>
+<polyline points="40.0,240.0 64.7,240.0 89.3,240.0 114.0,240.0 138.7,240.0 163.3,240.0 188.0,240.0 212.7,240.0 237.3,240.0 262.0,240.0 286.7,240.0 311.3,240.0 336.0,240.0 360.7,240.0 385.3,240.0 410.0,240.0 434.7,240.0 459.3,240.0 484.0,240.0 508.7,240.0 533.3,240.0 558.0,240.0 582.7,240.0 607.3,240.0 632.0,240.0 656.7,240.0 681.3,240.0 706.0,240.0 730.7,240.0 755.3,60.0 780.0,240.0" fill="none" stroke="#bf91f3" stroke-width="2"/>
 <circle cx="40.0" cy="240.0" r="3" fill="#38bdae"/>
-<text x="40.0" y="262" fill="#a9b1d6" text-anchor="middle">11-25</text>
+<text x="40.0" y="262" fill="#a9b1d6" text-anchor="middle">11-26</text>
 <circle cx="64.7" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="89.3" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="114.0" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="138.7" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="163.3" cy="240.0" r="3" fill="#38bdae"/>
-<text x="163.3" y="262" fill="#a9b1d6" text-anchor="middle">11-30</text>
+<text x="163.3" y="262" fill="#a9b1d6" text-anchor="middle">12-01</text>
 <circle cx="188.0" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="212.7" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="237.3" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="262.0" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="286.7" cy="240.0" r="3" fill="#38bdae"/>
-<text x="286.7" y="262" fill="#a9b1d6" text-anchor="middle">12-05</text>
+<text x="286.7" y="262" fill="#a9b1d6" text-anchor="middle">12-06</text>
 <circle cx="311.3" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="336.0" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="360.7" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="385.3" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="410.0" cy="240.0" r="3" fill="#38bdae"/>
-<text x="410.0" y="262" fill="#a9b1d6" text-anchor="middle">12-10</text>
+<text x="410.0" y="262" fill="#a9b1d6" text-anchor="middle">12-11</text>
 <circle cx="434.7" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="459.3" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="484.0" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="508.7" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="533.3" cy="240.0" r="3" fill="#38bdae"/>
-<text x="533.3" y="262" fill="#a9b1d6" text-anchor="middle">12-15</text>
+<text x="533.3" y="262" fill="#a9b1d6" text-anchor="middle">12-16</text>
 <circle cx="558.0" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="582.7" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="607.3" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="632.0" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="656.7" cy="240.0" r="3" fill="#38bdae"/>
-<text x="656.7" y="262" fill="#a9b1d6" text-anchor="middle">12-20</text>
+<text x="656.7" y="262" fill="#a9b1d6" text-anchor="middle">12-21</text>
 <circle cx="681.3" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="706.0" cy="240.0" r="3" fill="#38bdae"/>
 <circle cx="730.7" cy="240.0" r="3" fill="#38bdae"/>
-<circle cx="755.3" cy="240.0" r="3" fill="#38bdae"/>
-<circle cx="780.0" cy="60.0" r="3" fill="#38bdae"/>
-<text x="780.0" y="262" fill="#a9b1d6" text-anchor="middle">12-25</text>
+<circle cx="755.3" cy="60.0" r="3" fill="#38bdae"/>
+<circle cx="780.0" cy="240.0" r="3" fill="#38bdae"/>
+<text x="780.0" y="262" fill="#a9b1d6" text-anchor="middle">12-26</text>
 </svg>
